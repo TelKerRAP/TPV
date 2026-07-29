@@ -1,0 +1,31 @@
+
+[
+{
+"tpv":"TPV-0001",
+"modelo":"Ingenico Move5000",
+"sim":"8952021234567890123",
+"compania":"Telcel",
+"serie":"ING5000MX001",
+"afiliacion":"AF-10001",
+"estado":"Activo",
+"historia":[
+{"fecha":"01/01/2026","descripcion":"Alta del equipo"},
+{"fecha":"15/01/2026","descripcion":"Asignado a Sucursal Centro"},
+{"fecha":"22/04/2026","descripcion":"Cambio de SIM"},
+{"fecha":"29/07/2026","descripcion":"Operando correctamente"}
+]
+},
+{
+"tpv":"TPV-0002",
+"modelo":"Verifone V240M",
+"sim":"8952020009988776655",
+"compania":"AT&T",
+"serie":"VF240M002",
+"afiliacion":"AF-10002",
+"estado":"Taller",
+"historia":[
+{"fecha":"12/03/2026","descripcion":"Pantalla dañada"},
+{"fecha":"14/03/2026","descripcion":"Enviado a reparación"}
+]
+}
+]
